@@ -1,0 +1,749 @@
+{
+  "id": "4de62f1b-69b3-48d7-b453-c09dc1eb9cf9",
+  "model": "about",
+  "slug": "about",
+  "locale": null,
+  "data": {
+    "cards": {
+      "repeatable": [
+        {
+          "_id": "JHd4mvuVl7",
+          "_key": "mtrj3l3dcmr",
+          "text": "Founder & CEO",
+          "image": {
+            "id": "8df8ce46-161e-4a6c-b6e2-23132e59a1d5",
+            "url": "https://cdn.bettercms.ai/media/8df8ce46-161e-4a6c-b6e2-23132e59a1d5/team-aisha.jpg?v=1",
+            "name": "team-aisha.jpg",
+            "altText": "Aisha Khan"
+          },
+          "title": "Aisha Khan",
+          "description": {
+            "html": "Aisha spent ten years building marketing sites before starting Lumen.",
+            "value": [
+              {
+                "_key": "ma0rBdVCDcNG",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "FcnguvJsRXZE",
+                    "text": "Aisha spent ten years building marketing sites before starting Lumen.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "sQVu4VXy18",
+          "_key": "m1o1bcqewvi",
+          "text": "Head of Engineering",
+          "image": {
+            "id": "9273c944-cd5a-4181-a059-66c1b85345fb",
+            "url": "https://cdn.bettercms.ai/media/9273c944-cd5a-4181-a059-66c1b85345fb/team-ben.jpg?v=1",
+            "name": "team-ben.jpg",
+            "altText": "Ben Carter"
+          },
+          "title": "Ben Carter",
+          "description": {
+            "html": "Ben leads the platform team and still reviews every pull request.",
+            "value": [
+              {
+                "_key": "iQmRAq76YRP8",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "5OsN3w2ow1u3",
+                    "text": "Ben leads the platform team and still reviews every pull request.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "rrMPyfVtQI",
+          "_key": "m1czh8tqjboq",
+          "text": "Design Lead",
+          "image": {
+            "id": "aa47d38f-b3f6-4e51-8720-933529ca7306",
+            "url": "https://cdn.bettercms.ai/media/aa47d38f-b3f6-4e51-8720-933529ca7306/team-chen.jpg?v=1",
+            "name": "team-chen.jpg",
+            "altText": "Chen Wei"
+          },
+          "title": "Chen Wei",
+          "description": {
+            "html": "Chen owns the design system and the component library.",
+            "value": [
+              {
+                "_key": "w5itrbEBxq9l",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "i8l6dGLeIBZH",
+                    "text": "Chen owns the design system and the component library.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "VQOj9ZfUAs",
+          "_key": "m284725blmdb",
+          "text": "Customer Success",
+          "image": {
+            "id": "a7fd702b-2f68-49b7-9e48-7856aaa2f19b",
+            "url": "https://cdn.bettercms.ai/media/a7fd702b-2f68-49b7-9e48-7856aaa2f19b/team-diego.jpg?v=1",
+            "name": "team-diego.jpg",
+            "altText": "Diego Alvarez"
+          },
+          "title": "Diego Alvarez",
+          "description": {
+            "html": "Diego helps new teams migrate and get their first page live.",
+            "value": [
+              {
+                "_key": "RacBx4IMOzGB",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "vc1AaSAmHsHv",
+                    "text": "Diego helps new teams migrate and get their first page live.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "nav-logo": {
+      "id": "efc424bd-593a-497f-83e9-7e3ed0b0502b",
+      "url": "https://cdn.bettercms.ai/media/efc424bd-593a-497f-83e9-7e3ed0b0502b/logo.svg?v=1",
+      "name": "logo.svg",
+      "altText": "Lumen Studio"
+    },
+    "hero-image": {
+      "id": "429c7b8e-000d-4ef0-ac08-d2690ffd7619",
+      "url": "https://cdn.bettercms.ai/media/429c7b8e-000d-4ef0-ac08-d2690ffd7619/inline-public.jpg?v=1",
+      "name": "inline-public.jpg",
+      "altText": "Inline image inside about page text"
+    },
+    "hero-intro": {
+      "html": "<p>Lumen started with a simple frustration: <strong>marketing teams waited weeks</strong> for small text changes. We wanted a workflow where developers own the components and editors own the words.</p>",
+      "value": [
+        {
+          "_key": "hzMottrjasJi",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "UN83Vr42EBs7",
+              "text": "Lumen started with a simple frustration: ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "o6MPn4L1kvCE",
+              "text": "marketing teams waited weeks",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "Vh0jp9LmC2V5",
+              "text": " for small text changes. We wanted a workflow where developers own the components and editors own the words.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "hero-quote": {
+      "html": "“Good tools disappear. The team should only notice the work.” — Aisha Khan",
+      "value": [
+        {
+          "_key": "Ygy89A87XIUs",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "hfecfOZQzOwV",
+              "text": "“Good tools disappear. The team should only notice the work.” — Aisha Khan",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "stats-band": {
+      "html": "<h2 class=\"section-title\">Our story</h2><ul><li><strong data-astro-cid-ta2fbyqs=\"\">2022</strong> Lumen founded in Bengaluru.</li><li><strong data-astro-cid-ta2fbyqs=\"\">2023</strong> First 20 customer sites launched.</li><li><strong data-astro-cid-ta2fbyqs=\"\">2024</strong> GitHub sync released.</li><li><strong data-astro-cid-ta2fbyqs=\"\">2026</strong> Moved every customer to Astro.</li></ul>",
+      "value": [
+        {
+          "_key": "k1",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "k2",
+              "text": "Our story",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "k2",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "k5",
+              "text": "2022",
+              "_type": "span",
+              "marks": [
+                "k3"
+              ]
+            },
+            {
+              "_key": "k6",
+              "text": " Lumen founded in Bengaluru.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "tag": "strong",
+              "_key": "k3",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-ta2fbyqs": ""
+              }
+            }
+          ]
+        },
+        {
+          "_key": "k3",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "k9",
+              "text": "2023",
+              "_type": "span",
+              "marks": [
+                "k7"
+              ]
+            },
+            {
+              "_key": "k10",
+              "text": " First 20 customer sites launched.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "tag": "strong",
+              "_key": "k7",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-ta2fbyqs": ""
+              }
+            }
+          ]
+        },
+        {
+          "_key": "k4",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "k13",
+              "text": "2024",
+              "_type": "span",
+              "marks": [
+                "k11"
+              ]
+            },
+            {
+              "_key": "k14",
+              "text": " GitHub sync released.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "tag": "strong",
+              "_key": "k11",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-ta2fbyqs": ""
+              }
+            }
+          ]
+        },
+        {
+          "_key": "k5",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "k17",
+              "text": "2026",
+              "_type": "span",
+              "marks": [
+                "k15"
+              ]
+            },
+            {
+              "_key": "k18",
+              "text": " Moved every customer to Astro.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "tag": "strong",
+              "_key": "k15",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-ta2fbyqs": ""
+              }
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "logos-image": {
+      "id": "7cc36fa7-d23d-447e-8301-b81294094b1f",
+      "url": "https://cdn.bettercms.ai/media/7cc36fa7-d23d-447e-8301-b81294094b1f/gallery-1.jpg?v=1",
+      "name": "gallery-1.jpg",
+      "altText": "Office one"
+    },
+    "footer-links": {
+      "repeatable": [
+        {
+          "_id": "BbXElHg6Eg",
+          "_key": "mnlqp469cto",
+          "link": "Home",
+          "link-href": "/"
+        },
+        {
+          "_id": "jYJdRWUhw4",
+          "_key": "m1aod7pfs6fw",
+          "link": "About",
+          "link-href": "/about"
+        },
+        {
+          "_id": "1xz_4aX01S",
+          "_key": "m27pjvowhnn2",
+          "link": "Pricing",
+          "link-href": "/pricing"
+        },
+        {
+          "_id": "3naImDbET3",
+          "_key": "m1rm8v7i1rou",
+          "link": "Blog",
+          "link-href": "/blog"
+        },
+        {
+          "_id": "1WGhmI2Ah_",
+          "_key": "mr4cfhwgz69",
+          "link": "FAQ",
+          "link-href": "/faq"
+        },
+        {
+          "_id": "N-slxEf0_X",
+          "_key": "m240tcshbxxj",
+          "link": "Contact",
+          "link-href": "/contact"
+        }
+      ]
+    },
+    "hero-eyebrow": "About us",
+    "hero-headline": "We build websites people can edit",
+    "logos-heading": "Office gallery",
+    "logos-image-2": {
+      "id": "fd27857f-234b-4a6a-b1ef-a20fd36a8cad",
+      "url": "https://cdn.bettercms.ai/media/fd27857f-234b-4a6a-b1ef-a20fd36a8cad/gallery-2.jpg?v=1",
+      "name": "gallery-2.jpg",
+      "altText": "Office two"
+    },
+    "logos-image-3": {
+      "id": "f8562a2a-93ee-44c9-a001-185341418aa0",
+      "url": "https://cdn.bettercms.ai/media/f8562a2a-93ee-44c9-a001-185341418aa0/gallery-3.jpg?v=1",
+      "name": "gallery-3.jpg",
+      "altText": "Office three"
+    },
+    "features-cards": {
+      "repeatable": [
+        {
+          "_id": "0kYl3cd0Ar",
+          "_key": "m2fulru1fud9",
+          "image": {
+            "id": "8df8ce46-161e-4a6c-b6e2-23132e59a1d5",
+            "url": "https://cdn.bettercms.ai/media/8df8ce46-161e-4a6c-b6e2-23132e59a1d5/team-aisha.jpg?v=1",
+            "name": "team-aisha.jpg",
+            "altText": "Aisha Khan"
+          },
+          "title": "Aisha Khan",
+          "description": {
+            "html": "Founder &amp; CEO",
+            "value": [
+              {
+                "_key": "pX25IqAk8sri",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "X2JWKRHiTW1P",
+                    "text": "Founder & CEO",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "zJykJzJNJ6",
+          "_key": "m168ada7egsi",
+          "image": {
+            "id": "9273c944-cd5a-4181-a059-66c1b85345fb",
+            "url": "https://cdn.bettercms.ai/media/9273c944-cd5a-4181-a059-66c1b85345fb/team-ben.jpg?v=1",
+            "name": "team-ben.jpg",
+            "altText": "Ben Carter"
+          },
+          "title": "Ben Carter",
+          "description": {
+            "html": "Head of Engineering",
+            "value": [
+              {
+                "_key": "jnospGUkUdnS",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "k0zRKRBJuZb6",
+                    "text": "Head of Engineering",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "dIIG0LCef5",
+          "_key": "m2fx1htzyzi5",
+          "image": {
+            "id": "aa47d38f-b3f6-4e51-8720-933529ca7306",
+            "url": "https://cdn.bettercms.ai/media/aa47d38f-b3f6-4e51-8720-933529ca7306/team-chen.jpg?v=1",
+            "name": "team-chen.jpg",
+            "altText": "Chen Wei"
+          },
+          "title": "Chen Wei",
+          "description": {
+            "html": "Design Lead",
+            "value": [
+              {
+                "_key": "hON1mcDrprRc",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "5e0ALnhhpvMl",
+                    "text": "Design Lead",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "CKjWqN9P0-",
+          "_key": "m1i0bhnp6fwj",
+          "image": {
+            "id": "a7fd702b-2f68-49b7-9e48-7856aaa2f19b",
+            "url": "https://cdn.bettercms.ai/media/a7fd702b-2f68-49b7-9e48-7856aaa2f19b/team-diego.jpg?v=1",
+            "name": "team-diego.jpg",
+            "altText": "Diego Alvarez"
+          },
+          "title": "Diego Alvarez",
+          "description": {
+            "html": "Customer Success",
+            "value": [
+              {
+                "_key": "1iMpiw4j5zAu",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "yw0vT7HGjifW",
+                    "text": "Customer Success",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "features-intro": {
+      "html": "Click a card to read the full bio in a popup.",
+      "value": [
+        {
+          "_key": "5yzN1OSf5MgS",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "EIWQ4xWCV0qx",
+              "text": "Click a card to read the full bio in a popup.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-heading": "Pages",
+    "footer-links-2": {
+      "repeatable": [
+        {
+          "_id": "jCy54OIFqD",
+          "_key": "m1ci176gcta1",
+          "link": "X / Twitter",
+          "link-href": "https://x.com"
+        },
+        {
+          "_id": "s3CGAbUWqZ",
+          "_key": "m27o4jtpoean",
+          "link": "LinkedIn",
+          "link-href": "https://linkedin.com"
+        },
+        {
+          "_id": "GRkb2UbTFP",
+          "_key": "m1sr8t9k2nb9",
+          "link": "GitHub",
+          "link-href": "https://github.com"
+        }
+      ]
+    },
+    "hero-paragraph": {
+      "html": "<p>This paragraph is <em>hardcoded</em> in <code>about.astro</code>. It includes a <a href=\"https://astro.build\" target=\"_blank\" rel=\"noopener noreferrer\">link to Astro</a>, a line<br/>break, and an inline image below.</p>",
+      "value": [
+        {
+          "_key": "BgWDv42GMAeI",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "04jNPZTclsAl",
+              "text": "This paragraph is ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "SxuU7SNWdVqG",
+              "text": "hardcoded",
+              "_type": "span",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "_key": "mgnEDrhfMS1b",
+              "text": " in ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "24XXZNX9wtDY",
+              "text": "about.astro",
+              "_type": "span",
+              "marks": [
+                "code"
+              ]
+            },
+            {
+              "_key": "6esCFqgndYIg",
+              "text": ". It includes a ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "VoclNoR4LDjb",
+              "text": "link to Astro",
+              "_type": "span",
+              "marks": [
+                "3Wv749NJrIQJ"
+              ]
+            },
+            {
+              "_key": "msqu9yXPEAvt",
+              "text": ", a line",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "3FrsWXMoASOQ",
+              "text": "\n",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "Z5Vxy6lLHQtn",
+              "text": "break, and an inline image below.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "rel": "noopener",
+              "_key": "3Wv749NJrIQJ",
+              "href": "https://astro.build",
+              "_type": "link",
+              "target": "_blank"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "features-heading": "Meet the team",
+    "footer-copyright": {
+      "html": "© 2026 Lumen Studio. All rights reserved.",
+      "value": [
+        {
+          "_key": "9C7XfLdfLXFb",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "UbWv6sSZ2Igk",
+              "text": "© 2026 Lumen Studio. All rights reserved.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-paragraph": {
+      "html": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+      "value": [
+        {
+          "_key": "rSW2582HjsTY",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "OZrQbnJsf8Bp",
+              "text": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-subheading": "Follow us",
+    "footer-subheading-2": "Newsletter",
+    "announcement-paragraph": {
+      "html": "<p>New: our spring launch offer is live — 20% off all plans. <a href=\"/pricing\">See pricing →</a></p>",
+      "value": [
+        {
+          "_key": "WqGAXj5RQxZz",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ssrRjjOtofwy",
+              "text": "New: our spring launch offer is live — 20% off all plans. ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "NI9B38ckTizs",
+              "text": "See pricing →",
+              "_type": "span",
+              "marks": [
+                "IqCpvdReEiRU"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "IqCpvdReEiRU",
+              "href": "/pricing",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    }
+  }
+}

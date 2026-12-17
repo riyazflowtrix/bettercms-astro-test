@@ -1,0 +1,121 @@
+{
+  "id": "e5d6ab06-00db-4ecb-9c5e-175b74005a3f",
+  "slug": "pricing",
+  "title": "Pricing | Lumen Studio",
+  "blocks": [
+    {
+      "id": "mSrSVaYYocj4qut-Z68GB",
+      "type": "component",
+      "props": {
+        "bind": "sec0",
+        "componentId": ""
+      }
+    },
+    {
+      "id": "hNEQy6rZz8BG3z51jEj60",
+      "type": "component",
+      "props": {
+        "bind": "sec1",
+        "componentId": ""
+      }
+    },
+    {
+      "id": "xRCPPHWk-vWqFI7r1rGQ9",
+      "type": "component",
+      "label": "FAQ",
+      "props": {
+        "source": {
+          "answer": "faq-answer",
+          "heading": "faq-heading",
+          "answer_2": "faq-answer-2",
+          "answer_3": "faq-answer-3",
+          "question": "faq-question",
+          "question_2": "faq-question-2",
+          "question_3": "faq-question-3"
+        },
+        "overrides": {
+          "answer": "Yes. Plans are month to month and you can cancel from the billing page.",
+          "heading": "Pricing questions",
+          "answer_2": {
+            "html": "Every plan includes a <em>14-day free trial</em>. No credit card required.",
+            "value": [
+              {
+                "_key": "MNLbTqrbHqqW",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "bjG01rQIw0K4",
+                    "text": "Every plan includes a ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "qvnnvO9PBMwF",
+                    "text": "14-day free trial",
+                    "_type": "span",
+                    "marks": [
+                      "em"
+                    ]
+                  },
+                  {
+                    "_key": "clXEcnZwVmrl",
+                    "text": ". No credit card required.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_3": {
+            "html": "We offer 50% off for registered non-profits. <a href=\"/contact\">Contact us</a> to apply.",
+            "value": [
+              {
+                "_key": "gJOdvzQcas3i",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "5IkabrEHePkd",
+                    "text": "We offer 50% off for registered non-profits. ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "4l3hcJsi5sQG",
+                    "text": "Contact us",
+                    "_type": "span",
+                    "marks": [
+                      "pbXaXRt6MAPG"
+                    ]
+                  },
+                  {
+                    "_key": "Vxx7LHhOO4QE",
+                    "text": " to apply.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "_key": "pbXaXRt6MAPG",
+                    "href": "/contact",
+                    "_type": "link"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "question": "Can I cancel anytime?",
+          "question_2": "Is there a free trial?",
+          "question_3": "Do you offer discounts for non-profits?"
+        },
+        "componentId": "a54590c8-a24f-4925-a182-a5c8e5af3027"
+      }
+    }
+  ]
+}

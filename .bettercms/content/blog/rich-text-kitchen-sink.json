@@ -1,0 +1,1014 @@
+{
+  "id": "VJFLUXytVmoaUC5UErkrP",
+  "model": "blog",
+  "slug": "rich-text-kitchen-sink",
+  "locale": null,
+  "data": {
+    "h2": "Inline formatting",
+    "body": {
+      "html": "<p>This post exists to test the <strong>rich text editor</strong>. Every block below is a different element. Edit each one in BetterCMS, publish, and check the Markdown diff in GitHub.</p><h2>Inline formatting</h2><p>Plain text, <strong>bold text</strong>, <em>italic text</em>, <strong><em>bold and italic</em></strong>, <del>strikethrough</del>, <code>inline code</code>, and a <a href=\"/\">link to the home page</a>. Here is an <a href=\"https://astro.build\">external link</a> with a title attribute.</p><p>A line with a hard break at the end<br/>and the next line right after it.</p><p>Special characters: é ü ñ ç, 中文字符, عربى (RTL), emoji 🚀🔥✅, and symbols © ® ™ € £ ₹ &amp; &lt; &gt;.</p><h2>Headings</h2><h3>Heading level 3</h3><h4>Heading level 4</h4><h5>Heading level 5</h5><h2>Lists</h2><p>Unordered list:</p><ul><li>First item</li><li>Second item with <strong>bold</strong><ul><li>Nested item one</li><li>Nested item two</li></ul></li><li>Third item</li></ul><p>Ordered list:</p><ol><li>Connect the repository</li><li>Edit the content</li><li>Publish the change</li></ol><p>Task list:</p><ul><li>Write the post</li><li>Review the post</li></ul><h2>Images inside rich text</h2><p>An image from the content folder (relative path, optimised by Astro):</p><p></p><p>An image from <code>/public</code> (absolute path, not optimised):</p><p></p><p>An image wrapped in a link:</p><p></p><p>An image with a caption using raw HTML:</p><p>This caption is written in raw HTML inside Markdown.</p><h2>Quotes</h2><blockquote>Good tools disappear. The team should only notice the work.<br/>— Aisha Khan</blockquote><h2>Code blocks</h2><pre><code class=\"language-js\">// A fenced code block with syntax highlighting\nexport function greet(name) {\n  return `Hello, ${name}!`;\n}</code></pre><pre><code class=\"language-bash\">npm create astro@latest</code></pre><h2>Tables</h2><p>Plan</p><p>Price</p><p>Editors</p><p>Starter</p><p>$19</p><p>2</p><p>Team</p><p>$49</p><p>Unlimited</p><p>Enterprise</p><p>N/A</p><p>Unlimited</p><h2>Horizontal rule</h2><p>Text above the rule.</p><p>Text below the rule.</p><h2>Embedded HTML</h2><p>Click to expand (HTML inside Markdown)</p><p>This collapsible block is raw HTML. Check that the editor does not strip or escape it.</p><h2>Footnotes</h2><p>Here is a sentence with a footnote.[^1]</p><p>[^1]: And this is the footnote text.</p>",
+      "value": [
+        {
+          "_key": "M17bssAkb6GU",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "GCVsNU1dsDBZ",
+              "text": "This post exists to test the ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "9MicKQpGYh0g",
+              "text": "rich text editor",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "5nahq9TfxjKU",
+              "text": ". Every block below is a different element. Edit each one in BetterCMS, publish, and check the Markdown diff in GitHub.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "IR8MYI9jU6oq",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "RSUAXDEcvapt",
+              "text": "Inline formatting",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "AIWEaXZTf6ZY",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "OmzMrtHHFg3z",
+              "text": "Plain text, ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "1n9rWYBFdqZF",
+              "text": "bold text",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "PeOqS7fFrRnf",
+              "text": ", ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "HekdAy6iF7JT",
+              "text": "italic text",
+              "_type": "span",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "_key": "SdxDL8erhXnD",
+              "text": ", ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "U8iLwNiBQpP3",
+              "text": "bold and italic",
+              "_type": "span",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "_key": "vUIYoPanQgkC",
+              "text": ", ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "chvytvlmv56O",
+              "text": "strikethrough",
+              "_type": "span",
+              "marks": [
+                "1xYIkX5m4z5K"
+              ]
+            },
+            {
+              "_key": "FLmx3WEVPXoc",
+              "text": ", ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "Q5sku7W36AuN",
+              "text": "inline code",
+              "_type": "span",
+              "marks": [
+                "code"
+              ]
+            },
+            {
+              "_key": "tot8md0kzER9",
+              "text": ", and a ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "TeERyHhOB4nz",
+              "text": "link to the home page",
+              "_type": "span",
+              "marks": [
+                "HmyXJt2TpAiR"
+              ]
+            },
+            {
+              "_key": "ZTIHXyPNknoF",
+              "text": ". Here is an ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "Z7hOEXWfA43K",
+              "text": "external link",
+              "_type": "span",
+              "marks": [
+                "es7JXF0xGt1a"
+              ]
+            },
+            {
+              "_key": "DdbVcDP62pAy",
+              "text": " with a title attribute.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "del",
+              "_key": "1xYIkX5m4z5K",
+              "_type": "styled"
+            },
+            {
+              "_key": "HmyXJt2TpAiR",
+              "href": "/",
+              "_type": "link"
+            },
+            {
+              "_key": "es7JXF0xGt1a",
+              "href": "https://astro.build",
+              "_type": "link"
+            }
+          ]
+        },
+        {
+          "_key": "BcVJShrmfman",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "AZxXzXph2DRr",
+              "text": "A line with a hard break at the end\nand the next line right after it.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "V6twYOoMASSH",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ic4Nxw08W3yx",
+              "text": "Special characters: é ü ñ ç, 中文字符, عربى (RTL), emoji 🚀🔥✅, and symbols © ® ™ € £ ₹ & < >.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "46ygocthfn4W",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "FHekVKl8Pk3n",
+              "text": "Headings",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "qEn3i9wvbyUG",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "jYflW0Y8lj0f",
+              "text": "Heading level 3",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "qY5CuSctWA0C",
+          "_type": "block",
+          "style": "h4",
+          "children": [
+            {
+              "_key": "j8ycxayrtYN5",
+              "text": "Heading level 4",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "S3pvFkx8Tagc",
+          "_type": "block",
+          "style": "h5",
+          "children": [
+            {
+              "_key": "weglZQpX44uz",
+              "text": "Heading level 5",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "v9UaJLQ7ZLzU",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "zajNAo9cnJHp",
+              "text": "Lists",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "ghWFMisWnIkg",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "UiD7Pzr8A6gM",
+              "text": "Unordered list:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "977yxPHEThKJ",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "tbfMQT1akh3y",
+              "text": "First item",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "HbKsRZHrWVdA",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "qoVXxH41Ybx8",
+              "text": "Second item with ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "rklwgrD78rbn",
+              "text": "bold",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "jNvVBHEePoxP",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "h9oiCx7D8Qe0",
+              "text": "Nested item one",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "luHnQcVhzBIa",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "1pFx2u0Wjncb",
+              "text": "Nested item two",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "ASOFMvj6mHFY",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "utI41AF3rSCp",
+              "text": "Third item",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "ls3AxsWN8tHi",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "O51aIm00DOSw",
+              "text": "Ordered list:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "aLblEAHhiPC5",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "MBgueLneCn8k",
+              "text": "Connect the repository",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "markDefs": []
+        },
+        {
+          "_key": "fyzOmhEaqqZg",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "WZRRuRd8Tbvf",
+              "text": "Edit the content",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "markDefs": []
+        },
+        {
+          "_key": "6h1Mn6OVVLeW",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "AxlPYaCUYyze",
+              "text": "Publish the change",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "number",
+          "markDefs": []
+        },
+        {
+          "_key": "qDnUpc7enshz",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "bO9vWmfHt2Cj",
+              "text": "Task list:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "LRIHINFYOvaK",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "772W5zAHV5FO",
+              "text": "Write the post",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "j4NCrephX5w7",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Z8cbIDt6D6kk",
+              "text": "Review the post",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "EmIg1TjPOIQ1",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "ODqEpyYlpEUk",
+              "text": "Images inside rich text",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "AO4o2eoX6Jwh",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "7x44G1iLfReQ",
+              "text": "An image from the content folder (relative path, optimised by Astro):",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "JznrRYwSLLJO",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "82x2Lxpovy7V",
+              "text": "",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "JI2aEeFZrwlZ",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ZcbGqn7epNYI",
+              "text": "An image from ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "NVhbFFAzb49w",
+              "text": "/public",
+              "_type": "span",
+              "marks": [
+                "code"
+              ]
+            },
+            {
+              "_key": "6PZPldd6kwW7",
+              "text": " (absolute path, not optimised):",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "8Q3PS5mEdnto",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Ce8V5N53cXQR",
+              "text": "",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "iaNX8ACsqD1d",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "mialg9ySGyYg",
+              "text": "An image wrapped in a link:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "JdNcoScTnJao",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "RaWk17wQzS4s",
+              "text": "",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "5mS3TmYNi2Yu",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "SZSJ6z0AAVLx",
+              "text": "An image with a caption using raw HTML:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "PlpieRAI2VVE",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "9oCggTunTKoj",
+              "text": "This caption is written in raw HTML inside Markdown.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "yo4OgVgyEHMU",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "tocpyukjbW0E",
+              "text": "Quotes",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "ZklbiqjZkiwD",
+          "_type": "block",
+          "style": "blockquote",
+          "children": [
+            {
+              "_key": "W1IIstCU9pVk",
+              "text": "Good tools disappear. The team should only notice the work.\n— Aisha Khan",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "WNs7AzBcJaKs",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "frngl5NwhClq",
+              "text": "Code blocks",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "dhwxNX37UwwH",
+          "code": "// A fenced code block with syntax highlighting\nexport function greet(name) {\n  return `Hello, ${name}!`;\n}",
+          "_type": "bcmsCode",
+          "language": "js"
+        },
+        {
+          "_key": "BNBxCu0GIkA3",
+          "code": "npm create astro@latest",
+          "_type": "bcmsCode",
+          "language": "bash"
+        },
+        {
+          "_key": "Jn7yjpi46CLh",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "8ysTvEIBCqYu",
+              "text": "Tables",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "sErzu8JZURHP",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Nz8l2PKC02kt",
+              "text": "Plan",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "6ehZCYzBH7u8",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "OuVxskjataw4",
+              "text": "Price",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "SahffPAdMkp5",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "fgaN33zsvDI0",
+              "text": "Editors",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "AGFc7aeDiwaI",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "VvNDEE40bGOn",
+              "text": "Starter",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "mBUWRtBWiKXn",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "aXIilhl8kP2n",
+              "text": "$19",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "fEHt6U68W9Yf",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "OMP5mPXjON1g",
+              "text": "2",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "ylAOkVJRefmK",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "CtElia7pKsPe",
+              "text": "Team",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "gD10U3ku2IL9",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "NspEWcHCMWc5",
+              "text": "$49",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "1e5kueUf4lwm",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "PhQ6aHiDrMEA",
+              "text": "Unlimited",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "X7O5edcYSXI2",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "G3OyelW0owIX",
+              "text": "Enterprise",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "Jpxbbb4axFKM",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "PoqMkSOoZrUL",
+              "text": "N/A",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "hiIQseJ8XtEN",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "wnH0ykU9FP4N",
+              "text": "Unlimited",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "P7fWioRZADdV",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "ViOoTNWpG6aw",
+              "text": "Horizontal rule",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "X9Bgjtk0aLlL",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "e1ap7vQexnrF",
+              "text": "Text above the rule.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "KetVRysYUMDT",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "zi4pVnQFydiX",
+              "text": "Text below the rule.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "hbK4bvpSP2ac",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "0v5sPH3X0dt0",
+              "text": "Embedded HTML",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "avfF6IhMW0gw",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "S0g5rkGQU7ns",
+              "text": "Click to expand (HTML inside Markdown)",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "dFBPMSsJxNU5",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "RJVA0Jr52JIx",
+              "text": "This collapsible block is raw HTML. Check that the editor does not strip or escape it.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "dmSdkPVThv21",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "imKS1NtJMXVy",
+              "text": "Footnotes",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "LMYRzfSSCaLq",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "LpgDSfHAek8j",
+              "text": "Here is a sentence with a footnote.[^1]",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "3rwJKF0uxgbY",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "yTJHdx6UCMC3",
+              "text": "[^1]: And this is the footnote text.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "h2-2": "Headings",
+    "tags": [
+      "guide",
+      "editor"
+    ],
+    "cover": {
+      "id": "c20dad59-22fb-406b-962d-53bd4930de72",
+      "url": "https://cdn.bettercms.ai/media/c20dad59-22fb-406b-962d-53bd4930de72/blog-cover-1.jpg?v=1",
+      "name": "blog-cover-1.jpg",
+      "altText": "Purple gradient cover image"
+    },
+    "title": "Rich text kitchen sink: every formatting option in one post",
+    "author": "Aisha Khan",
+    "pubDate": "2026-10-15",
+    "coverAlt": "Purple gradient cover image",
+    "featured": true,
+    "description": "A Markdown post with every rich text element, inline images, tables and code, for testing the editor.",
+    "updatedDate": "2026-10-18"
+  }
+}

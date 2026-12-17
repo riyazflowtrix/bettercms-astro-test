@@ -1,0 +1,565 @@
+{
+  "id": "62eafd70-d7cd-409e-afd1-ec995f03a4a4",
+  "model": "privacy",
+  "slug": "privacy",
+  "locale": null,
+  "data": {
+    "nav-logo": {
+      "id": "efc424bd-593a-497f-83e9-7e3ed0b0502b",
+      "url": "https://cdn.bettercms.ai/media/efc424bd-593a-497f-83e9-7e3ed0b0502b/logo.svg?v=1",
+      "name": "logo.svg",
+      "altText": "Lumen Studio"
+    },
+    "hero-band": [
+      {
+        "_key": "k1",
+        "_type": "block",
+        "style": "h1",
+        "children": [
+          {
+            "_key": "k2",
+            "text": "Privacy policy",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k2",
+        "_type": "block",
+        "style": "normal",
+        "children": [
+          {
+            "_key": "k4",
+            "text": "Last updated: 1 October 2026.",
+            "_type": "span",
+            "marks": [
+              "em"
+            ]
+          },
+          {
+            "_key": "k5",
+            "text": " This is a ",
+            "_type": "span",
+            "marks": []
+          },
+          {
+            "_key": "k6",
+            "text": "dummy policy",
+            "_type": "span",
+            "marks": [
+              "strong"
+            ]
+          },
+          {
+            "_key": "k7",
+            "text": " written as a Markdown page (not a collection entry) to test editing standalone ",
+            "_type": "span",
+            "marks": []
+          },
+          {
+            "_key": "k8",
+            "text": ".md",
+            "_type": "span",
+            "marks": [
+              "code"
+            ]
+          },
+          {
+            "_key": "k9",
+            "text": " pages.",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k3",
+        "_type": "block",
+        "style": "h2",
+        "children": [
+          {
+            "_key": "k11",
+            "text": "What we collect",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k4",
+        "_type": "block",
+        "level": 1,
+        "style": "normal",
+        "children": [
+          {
+            "_key": "k13",
+            "text": "Your name and email when you fill in a form",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "listItem": "bullet",
+        "markDefs": []
+      },
+      {
+        "_key": "k5",
+        "_type": "block",
+        "level": 1,
+        "style": "normal",
+        "children": [
+          {
+            "_key": "k15",
+            "text": "Anonymous analytics about page views",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "listItem": "bullet",
+        "markDefs": []
+      },
+      {
+        "_key": "k6",
+        "_type": "block",
+        "level": 1,
+        "style": "normal",
+        "children": [
+          {
+            "_key": "k17",
+            "text": "Cookies, only if you accept them in the banner",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "listItem": "bullet",
+        "markDefs": []
+      },
+      {
+        "_key": "k7",
+        "_type": "block",
+        "style": "h2",
+        "children": [
+          {
+            "_key": "k19",
+            "text": "How we use it",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k8",
+        "_type": "block",
+        "style": "normal",
+        "children": [
+          {
+            "_key": "k21",
+            "text": "We use your data to reply to you and to improve the site. We never sell it.",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k9",
+        "_type": "block",
+        "style": "h2",
+        "children": [
+          {
+            "_key": "k23",
+            "text": "Contact",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k10",
+        "_type": "block",
+        "style": "normal",
+        "children": [
+          {
+            "_key": "k26",
+            "text": "Questions? Email ",
+            "_type": "span",
+            "marks": []
+          },
+          {
+            "_key": "k27",
+            "text": "privacy@lumen-demo.example.com",
+            "_type": "span",
+            "marks": [
+              "k24"
+            ]
+          },
+          {
+            "_key": "k28",
+            "text": ".",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": [
+          {
+            "_key": "k24",
+            "href": "mailto:privacy@lumen-demo.example.com",
+            "_type": "link"
+          }
+        ]
+      }
+    ],
+    "hero-body": {
+      "html": "<h1>Privacy policy</h1><p><em>Last updated: 1 October 2026.</em> This is a <strong>dummy policy</strong> written as a Markdown page (not a collection entry) to test editing standalone <code>.md</code> pages.</p><h2>What we collect</h2><ul><li>Your name and email when you fill in a form</li><li>Anonymous analytics about page views</li><li>Cookies, only if you accept them in the banner</li></ul><h2>How we use it</h2><p>We use your data to reply to you and to improve the site. We never sell it.</p><h2>Contact</h2><p>Questions? Email <a href=\"mailto:privacy@lumen-demo.example.com\">privacy@lumen-demo.example.com</a>.</p>",
+      "value": [
+        {
+          "_key": "zYgr5RlLxQ5O",
+          "_type": "block",
+          "style": "h1",
+          "children": [
+            {
+              "_key": "qpJKQ6q2yUbR",
+              "text": "Privacy policy",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "zHfOkKYuuflf",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "YRaD5F5UE7Ct",
+              "text": "Last updated: 1 October 2026.",
+              "_type": "span",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "_key": "IYBPkba6GySE",
+              "text": " This is a ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "nX9T5yVUYaan",
+              "text": "dummy policy",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "BLcTMjHYT6Nv",
+              "text": " written as a Markdown page (not a collection entry) to test editing standalone ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "yOD4zpDwm7kX",
+              "text": ".md",
+              "_type": "span",
+              "marks": [
+                "code"
+              ]
+            },
+            {
+              "_key": "on0p8cCi5Bo6",
+              "text": " pages.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "tW0Enomg4z57",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "Dfqdvu4kToBy",
+              "text": "What we collect",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "jR5rhIeYVBvo",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "GG8QAG3DEWPH",
+              "text": "Your name and email when you fill in a form",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "Rc4jm9sj0Ajk",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "TSx6iE5G7s9U",
+              "text": "Anonymous analytics about page views",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "cZ4FFZlvb6pG",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "VHjJorSi6bBU",
+              "text": "Cookies, only if you accept them in the banner",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "vxHP3miTyE1z",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "KuOMuplzpg2M",
+              "text": "How we use it",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "X4eHBZ8aydaG",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "rskY6B1bGeMJ",
+              "text": "We use your data to reply to you and to improve the site. We never sell it.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "LnBHQBYN9gwP",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "LgGyZVK27r6V",
+              "text": "Contact",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "lFdr14nzHyFD",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "AZltjJk117Il",
+              "text": "Questions? Email ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "Me9Y5l7kNPIe",
+              "text": "privacy@lumen-demo.example.com",
+              "_type": "span",
+              "marks": [
+                "mOnqbghuyupI"
+              ]
+            },
+            {
+              "_key": "H6NdzCYUrCx2",
+              "text": ".",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "mOnqbghuyupI",
+              "href": "mailto:privacy@lumen-demo.example.com",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-links": {
+      "repeatable": [
+        {
+          "_id": "2VwLasVGhl",
+          "_key": "mhnvne8pz7t",
+          "link": "Home",
+          "link-href": "/"
+        },
+        {
+          "_id": "Y1AO3yvW5a",
+          "_key": "m28joncnqsrr",
+          "link": "About",
+          "link-href": "/about"
+        },
+        {
+          "_id": "DSfVY4Kxow",
+          "_key": "m267p3d602no",
+          "link": "Pricing",
+          "link-href": "/pricing"
+        },
+        {
+          "_id": "8ar3Kq3gZo",
+          "_key": "m1iw571pynhw",
+          "link": "Blog",
+          "link-href": "/blog"
+        },
+        {
+          "_id": "SGzhnQuSLU",
+          "_key": "mjtsd3mnl8m",
+          "link": "FAQ",
+          "link-href": "/faq"
+        },
+        {
+          "_id": "RoSI787Acb",
+          "_key": "m14e0pu9aw1q",
+          "link": "Contact",
+          "link-href": "/contact"
+        }
+      ]
+    },
+    "footer-heading": "Pages",
+    "footer-links-2": {
+      "repeatable": [
+        {
+          "_id": "CKBr_uwUt0",
+          "_key": "m13yadq6qe3r",
+          "link": "X / Twitter",
+          "link-href": "https://x.com"
+        },
+        {
+          "_id": "TTW10cKAA7",
+          "_key": "m164eol9adst",
+          "link": "LinkedIn",
+          "link-href": "https://linkedin.com"
+        },
+        {
+          "_id": "72lIsapg66",
+          "_key": "m20pdkc8oi24",
+          "link": "GitHub",
+          "link-href": "https://github.com"
+        }
+      ]
+    },
+    "footer-copyright": {
+      "html": "© 2026 Lumen Studio. All rights reserved.",
+      "value": [
+        {
+          "_key": "SHnAmCl38q9a",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "fLogBSDrLrJT",
+              "text": "© 2026 Lumen Studio. All rights reserved.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-paragraph": {
+      "html": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+      "value": [
+        {
+          "_key": "UtrUYouFZxyv",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "pSeUpZD7nq8w",
+              "text": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-subheading": "Follow us",
+    "footer-subheading-2": "Newsletter",
+    "announcement-paragraph": {
+      "html": "<p>New: our spring launch offer is live — 20% off all plans. <a href=\"/pricing\">See pricing →</a></p>",
+      "value": [
+        {
+          "_key": "0Bpucl3MiRIZ",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "aw2vWZ3ukkm4",
+              "text": "New: our spring launch offer is live — 20% off all plans. ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "A628k96NRFzV",
+              "text": "See pricing →",
+              "_type": "span",
+              "marks": [
+                "Su1WA9pbsnPn"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "Su1WA9pbsnPn",
+              "href": "/pricing",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    }
+  }
+}

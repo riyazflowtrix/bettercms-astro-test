@@ -1,0 +1,253 @@
+{
+  "id": "05208525-ce09-4373-9522-62dfb0557c01",
+  "model": "pricing",
+  "slug": "pricing",
+  "locale": null,
+  "data": {
+    "nav-logo": {
+      "id": "efc424bd-593a-497f-83e9-7e3ed0b0502b",
+      "url": "https://cdn.bettercms.ai/media/efc424bd-593a-497f-83e9-7e3ed0b0502b/logo.svg?v=1",
+      "name": "logo.svg",
+      "altText": "Lumen Studio"
+    },
+    "faq-answer": "Yes. Plans are month to month and you can cancel from the billing page.",
+    "faq-heading": "Pricing questions",
+    "modal-intro": {
+      "html": "Leave your email and we&#x27;ll reply within one business day.",
+      "value": [
+        {
+          "_key": "HySVL8D8qq1h",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "SKqD4D777Rtg",
+              "text": "Leave your email and we'll reply within one business day.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-answer-2": {
+      "html": "Every plan includes a <em>14-day free trial</em>. No credit card required.",
+      "value": [
+        {
+          "_key": "MNLbTqrbHqqW",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "bjG01rQIw0K4",
+              "text": "Every plan includes a ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "qvnnvO9PBMwF",
+              "text": "14-day free trial",
+              "_type": "span",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "_key": "clXEcnZwVmrl",
+              "text": ". No credit card required.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-answer-3": {
+      "html": "We offer 50% off for registered non-profits. <a href=\"/contact\">Contact us</a> to apply.",
+      "value": [
+        {
+          "_key": "gJOdvzQcas3i",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "5IkabrEHePkd",
+              "text": "We offer 50% off for registered non-profits. ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "4l3hcJsi5sQG",
+              "text": "Contact us",
+              "_type": "span",
+              "marks": [
+                "pbXaXRt6MAPG"
+              ]
+            },
+            {
+              "_key": "Vxx7LHhOO4QE",
+              "text": " to apply.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "pbXaXRt6MAPG",
+              "href": "/contact",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-question": "Can I cancel anytime?",
+    "footer-links": {
+      "repeatable": [
+        {
+          "_id": "JOCgiddyNE",
+          "_key": "m2co3fywq8lx",
+          "link": "Home",
+          "link-href": "/"
+        },
+        {
+          "_id": "jVeIpD9fKd",
+          "_key": "m1zpc60exo8b",
+          "link": "About",
+          "link-href": "/about"
+        },
+        {
+          "_id": "mIQEKsLIc1",
+          "_key": "mtks53pe0qa",
+          "link": "Pricing",
+          "link-href": "/pricing"
+        },
+        {
+          "_id": "Q_tlgoBVWz",
+          "_key": "mglbgwwk9iy",
+          "link": "Blog",
+          "link-href": "/blog"
+        },
+        {
+          "_id": "HBDA44jcEH",
+          "_key": "m3m1gwabce8",
+          "link": "FAQ",
+          "link-href": "/faq"
+        },
+        {
+          "_id": "xKvKY12Pth",
+          "_key": "m2dsv7yykyms",
+          "link": "Contact",
+          "link-href": "/contact"
+        }
+      ]
+    },
+    "modal-heading": "Talk to our sales team",
+    "faq-question-2": "Is there a free trial?",
+    "faq-question-3": "Do you offer discounts for non-profits?",
+    "footer-heading": "Pages",
+    "footer-links-2": {
+      "repeatable": [
+        {
+          "_id": "KPYeYCq7go",
+          "_key": "m17mvt8sntup",
+          "link": "X / Twitter",
+          "link-href": "https://x.com"
+        },
+        {
+          "_id": "LD-8OMPoNf",
+          "_key": "mbjx8w8qkmj",
+          "link": "LinkedIn",
+          "link-href": "https://linkedin.com"
+        },
+        {
+          "_id": "oqgLPyFsqQ",
+          "_key": "m87qtrujk64",
+          "link": "GitHub",
+          "link-href": "https://github.com"
+        }
+      ]
+    },
+    "footer-copyright": {
+      "html": "© 2026 Lumen Studio. All rights reserved.",
+      "value": [
+        {
+          "_key": "z2MvBlCjozq4",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "LWPx3KlXF2cp",
+              "text": "© 2026 Lumen Studio. All rights reserved.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-paragraph": {
+      "html": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+      "value": [
+        {
+          "_key": "N8HdMyK4wxNn",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "CxRB9XJsZjgK",
+              "text": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-subheading": "Follow us",
+    "footer-subheading-2": "Newsletter",
+    "announcement-paragraph": {
+      "html": "<p>New: our spring launch offer is live — 20% off all plans. <a href=\"/pricing\">See pricing →</a></p>",
+      "value": [
+        {
+          "_key": "YY0fj5gPK4eE",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "GqLbzJNI1kWj",
+              "text": "New: our spring launch offer is live — 20% off all plans. ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "K4BbuOWgS4GR",
+              "text": "See pricing →",
+              "_type": "span",
+              "marks": [
+                "p3pYl2z7qP3s"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "p3pYl2z7qP3s",
+              "href": "/pricing",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    }
+  }
+}

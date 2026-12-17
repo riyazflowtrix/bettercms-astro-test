@@ -1,0 +1,62 @@
+{
+  "id": "463e537c-99d6-42f1-9e15-0a55c3cb5b90",
+  "slug": "blog",
+  "title": "Blog | Lumen Studio",
+  "blocks": [
+    {
+      "id": "09aP9wVa5t4oU6YGYfnb5",
+      "type": "component",
+      "label": "Card list",
+      "props": {
+        "kept": {
+          "button_href": "BUTTON_LOOK_UNMAPPED",
+          "button_label": "BUTTON_LOOK_UNMAPPED",
+          "button_2_href": "BUTTON_LOOK_UNMAPPED",
+          "button_3_href": "BUTTON_LOOK_UNMAPPED",
+          "button_4_href": "BUTTON_LOOK_UNMAPPED",
+          "button_5_href": "BUTTON_LOOK_UNMAPPED",
+          "button_6_href": "BUTTON_LOOK_UNMAPPED",
+          "button_2_label": "BUTTON_LOOK_UNMAPPED",
+          "button_3_label": "BUTTON_LOOK_UNMAPPED",
+          "button_4_label": "BUTTON_LOOK_UNMAPPED",
+          "button_5_label": "BUTTON_LOOK_UNMAPPED",
+          "button_6_label": "BUTTON_LOOK_UNMAPPED",
+          "button_href_style": "BUTTON_LOOK_UNMAPPED",
+          "button_2_href_style": "BUTTON_LOOK_UNMAPPED",
+          "button_3_href_style": "BUTTON_LOOK_UNMAPPED",
+          "button_4_href_style": "BUTTON_LOOK_UNMAPPED",
+          "button_5_href_style": "BUTTON_LOOK_UNMAPPED",
+          "button_6_href_style": "BUTTON_LOOK_UNMAPPED"
+        },
+        "source": {
+          "intro": "cards-intro",
+          "headline": "cards-headline"
+        },
+        "overrides": {
+          "intro": {
+            "html": "Guides, updates and stories. Filter by tag:",
+            "value": [
+              {
+                "_key": "hqlPoBSjKDiH",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "5pCU2ufii76s",
+                    "text": "Guides, updates and stories. Filter by tag:",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "headline": "Blog"
+        },
+        "componentId": "46468c2d-a6db-4859-8eeb-569b3239a282"
+      }
+    }
+  ]
+}

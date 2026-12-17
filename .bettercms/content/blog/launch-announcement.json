@@ -1,0 +1,153 @@
+{
+  "id": "gqC7ZaJg0dXK_Xkl7UTjo",
+  "model": "blog",
+  "slug": "launch-announcement",
+  "locale": null,
+  "data": {
+    "h2": "What’s new",
+    "body": {
+      "html": "<p>Today we&#x27;re launching <strong>Lumen 2.0</strong>, our biggest release yet.</p><h2>What&#x27;s new</h2><ul><li>A faster visual editor</li><li>One-click publishing to GitHub</li><li>Scheduled posts</li></ul><p>We&#x27;d love your feedback. <a href=\"/contact\">Get in touch</a> and tell us what you think.</p>",
+      "value": [
+        {
+          "_key": "VVqqhWM1i6tJ",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "atJHdJ4GLBRN",
+              "text": "Today we're launching ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "5GvzdcMQcVPD",
+              "text": "Lumen 2.0",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "HTzpgDaAPYD2",
+              "text": ", our biggest release yet.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "vqUpOZEp9kpC",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "BabGqK5FL3dY",
+              "text": "What's new",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "rJ6hxSWHjzCc",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "4MwmWpPYnHLi",
+              "text": "A faster visual editor",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "14ORibLDb2oL",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Z9HxkDhyAlbK",
+              "text": "One-click publishing to GitHub",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "Y4jtayqJAvGs",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ReIdpGskK68S",
+              "text": "Scheduled posts",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "ebbmiSjkejcE",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "yY5Yqi3plVAI",
+              "text": "We'd love your feedback. ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "TKA3FKKHFzLf",
+              "text": "Get in touch",
+              "_type": "span",
+              "marks": [
+                "0bgQ1m6WWPkc"
+              ]
+            },
+            {
+              "_key": "ue1mzTeFUQh7",
+              "text": " and tell us what you think.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "0bgQ1m6WWPkc",
+              "href": "/contact",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tags": [
+      "news"
+    ],
+    "cover": {
+      "id": "3a6cc211-b5f7-4ae6-bfd3-2784ab1c2e22",
+      "url": "https://cdn.bettercms.ai/media/3a6cc211-b5f7-4ae6-bfd3-2784ab1c2e22/blog-cover-3.jpg?v=1",
+      "name": "blog-cover-3.jpg",
+      "altText": "Orange and red gradient cover image"
+    },
+    "title": "Lumen 2.0 is here",
+    "author": "Chen Wei",
+    "pubDate": "2026-09-28",
+    "coverAlt": "Orange and red gradient cover image",
+    "description": "A short, simple post to test basic editing of title, body and tags."
+  }
+}

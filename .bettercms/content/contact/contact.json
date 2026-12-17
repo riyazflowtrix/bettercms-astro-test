@@ -1,0 +1,311 @@
+{
+  "id": "c885aca9-3e46-41f5-b2c5-799fc5b7b97e",
+  "model": "contact",
+  "slug": "contact",
+  "locale": null,
+  "data": {
+    "nav-logo": {
+      "id": "efc424bd-593a-497f-83e9-7e3ed0b0502b",
+      "url": "https://cdn.bettercms.ai/media/efc424bd-593a-497f-83e9-7e3ed0b0502b/logo.svg?v=1",
+      "name": "logo.svg",
+      "altText": "Lumen Studio"
+    },
+    "modal-intro": {
+      "html": "Thanks for reaching out. A real person will reply within one business day.",
+      "value": [
+        {
+          "_key": "gBpciDode5HK",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "1As7fNtLA7Mn",
+              "text": "Thanks for reaching out. A real person will reply within one business day.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-links": {
+      "repeatable": [
+        {
+          "_id": "oI8OL5mDFc",
+          "_key": "m2cfw5y28aaf",
+          "link": "Home",
+          "link-href": "/"
+        },
+        {
+          "_id": "QH9rX2sOmR",
+          "_key": "m1q3oprpibqt",
+          "link": "About",
+          "link-href": "/about"
+        },
+        {
+          "_id": "c8OxQCvz1c",
+          "_key": "m1qcb4sacx5s",
+          "link": "Pricing",
+          "link-href": "/pricing"
+        },
+        {
+          "_id": "i0KqLDYaH-",
+          "_key": "mt2w98599e8",
+          "link": "Blog",
+          "link-href": "/blog"
+        },
+        {
+          "_id": "A1G3kJxxSe",
+          "_key": "m5pjofj0sp4",
+          "link": "FAQ",
+          "link-href": "/faq"
+        },
+        {
+          "_id": "uDA2CXimQS",
+          "_key": "my405reaiuk",
+          "link": "Contact",
+          "link-href": "/contact"
+        }
+      ]
+    },
+    "contact-intro": {
+      "html": "Tell us about your site and we&#x27;ll get back to you within one business day.",
+      "value": [
+        {
+          "_key": "DFoickfNapXf",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "YGZgWlBj46X7",
+              "text": "Tell us about your site and we'll get back to you within one business day.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "modal-heading": "Message sent 🎉",
+    "footer-heading": "Pages",
+    "footer-links-2": {
+      "repeatable": [
+        {
+          "_id": "mriCzz0T7n",
+          "_key": "m1mgqmit4re3",
+          "link": "X / Twitter",
+          "link-href": "https://x.com"
+        },
+        {
+          "_id": "lNkQaZPIGc",
+          "_key": "m1wc813jl6v9",
+          "link": "LinkedIn",
+          "link-href": "https://linkedin.com"
+        },
+        {
+          "_id": "a9l3m-sjLt",
+          "_key": "m2ftcc811h4v",
+          "link": "GitHub",
+          "link-href": "https://github.com"
+        }
+      ]
+    },
+    "contact-headline": "Let's talk",
+    "footer-copyright": {
+      "html": "© 2026 Lumen Studio. All rights reserved.",
+      "value": [
+        {
+          "_key": "7a2aizjzxnGq",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "AJA5wfE4aTYf",
+              "text": "© 2026 Lumen Studio. All rights reserved.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-paragraph": {
+      "html": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+      "value": [
+        {
+          "_key": "SQDtWI6mspWc",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "yCLwi8us67Zm",
+              "text": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "contact-paragraph": {
+      "html": "<p>42 MG Road, Bengaluru 560001, India<br/><a href=\"tel:+918012345678\">+91 80 1234 5678</a></p>",
+      "value": [
+        {
+          "_key": "VtXIKDdiOy9P",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "MMpDwubDcVCk",
+              "text": "42 MG Road, Bengaluru 560001, India",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "p12CryS020vL",
+              "text": "\n",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "ZAR2td7WxGEv",
+              "text": "+91 80 1234 5678",
+              "_type": "span",
+              "marks": [
+                "l2YptWtX3Rpo"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "l2YptWtX3Rpo",
+              "href": "tel:+918012345678",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-subheading": "Follow us",
+    "contact-subheading": "Bengaluru",
+    "contact-paragraph-2": {
+      "html": "<p>10 Fleet Street, London EC4Y 1AA, UK<br/><a href=\"tel:+442012345678\">+44 20 1234 5678</a></p>",
+      "value": [
+        {
+          "_key": "bnxicQDxLj25",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "6bmaEULugHbT",
+              "text": "10 Fleet Street, London EC4Y 1AA, UK",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "ttUy9c4Mq2ez",
+              "text": "\n",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "jkhP2KcY3wAt",
+              "text": "+44 20 1234 5678",
+              "_type": "span",
+              "marks": [
+                "mqVmgGjwldkv"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "mqVmgGjwldkv",
+              "href": "tel:+442012345678",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "contact-paragraph-3": {
+      "html": "<p>Email: <a href=\"mailto:hello@lumen-demo.example.com\">hello@lumen-demo.example.com</a></p>",
+      "value": [
+        {
+          "_key": "G4UYCEq9bAkx",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "lPBzpp9PTdDD",
+              "text": "Email: ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "FyPLalC5sQLY",
+              "text": "hello@lumen-demo.example.com",
+              "_type": "span",
+              "marks": [
+                "NNqBizX63oG1"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "NNqBizX63oG1",
+              "href": "mailto:hello@lumen-demo.example.com",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-subheading-2": "Newsletter",
+    "contact-subheading-2": "London",
+    "announcement-paragraph": {
+      "html": "<p>New: our spring launch offer is live — 20% off all plans. <a href=\"/pricing\">See pricing →</a></p>",
+      "value": [
+        {
+          "_key": "WTjCeI14UIVH",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "WNppVNIgvVNK",
+              "text": "New: our spring launch offer is live — 20% off all plans. ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "fTjVmUDhR0O6",
+              "text": "See pricing →",
+              "_type": "span",
+              "marks": [
+                "x6JoqYEQot7D"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "x6JoqYEQot7D",
+              "href": "/pricing",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    }
+  }
+}

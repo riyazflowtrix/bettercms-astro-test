@@ -1,0 +1,15 @@
+{
+  "id": "ae59c0f5-ed05-48bd-941e-419b906a2563",
+  "slug": "privacy",
+  "title": "Privacy policy | Lumen Studio",
+  "blocks": [
+    {
+      "id": "Nr9UJeHLxPcJL7y5LxYQO",
+      "type": "component",
+      "props": {
+        "bind": "sec0",
+        "componentId": ""
+      }
+    }
+  ]
+}

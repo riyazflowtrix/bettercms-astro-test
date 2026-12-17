@@ -1,0 +1,198 @@
+{
+  "id": "379a5ed0-7aa3-4aff-8238-47431eecce39",
+  "model": "blog",
+  "slug": "blog",
+  "locale": null,
+  "data": {
+    "nav-logo": {
+      "id": "efc424bd-593a-497f-83e9-7e3ed0b0502b",
+      "url": "https://cdn.bettercms.ai/media/efc424bd-593a-497f-83e9-7e3ed0b0502b/logo.svg?v=1",
+      "name": "logo.svg",
+      "altText": "Lumen Studio"
+    },
+    "cards-intro": {
+      "html": "Guides, updates and stories. Filter by tag:",
+      "value": [
+        {
+          "_key": "hqlPoBSjKDiH",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "5pCU2ufii76s",
+              "text": "Guides, updates and stories. Filter by tag:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "cards-button": {
+      "label": "All",
+      "action": "code"
+    },
+    "footer-links": {
+      "repeatable": [
+        {
+          "_id": "9s6eWYfw6b",
+          "_key": "m11dy0wi74w",
+          "link": "Home",
+          "link-href": "/"
+        },
+        {
+          "_id": "rKazBBtGoR",
+          "_key": "my9v8l712yr",
+          "link": "About",
+          "link-href": "/about"
+        },
+        {
+          "_id": "lGetzyfG8i",
+          "_key": "m5j8hs4hyon",
+          "link": "Pricing",
+          "link-href": "/pricing"
+        },
+        {
+          "_id": "rUsejW28mb",
+          "_key": "mybmyf7l19g",
+          "link": "Blog",
+          "link-href": "/blog"
+        },
+        {
+          "_id": "9QJDG2KfDF",
+          "_key": "m59qm7r4hsx",
+          "link": "FAQ",
+          "link-href": "/faq"
+        },
+        {
+          "_id": "IBK1_FIuNg",
+          "_key": "mj39aqafmd8",
+          "link": "Contact",
+          "link-href": "/contact"
+        }
+      ]
+    },
+    "cards-button-2": {
+      "label": "guide",
+      "action": "code"
+    },
+    "cards-button-3": {
+      "label": "editor",
+      "action": "code"
+    },
+    "cards-button-4": {
+      "label": "mdx",
+      "action": "code"
+    },
+    "cards-button-5": {
+      "label": "components",
+      "action": "code"
+    },
+    "cards-button-6": {
+      "label": "news",
+      "action": "code"
+    },
+    "cards-headline": "Blog",
+    "footer-heading": "Pages",
+    "footer-links-2": {
+      "repeatable": [
+        {
+          "_id": "ZXhz87BjIP",
+          "_key": "mofbtvu7zan",
+          "link": "X / Twitter",
+          "link-href": "https://x.com"
+        },
+        {
+          "_id": "7SU3igaZmi",
+          "_key": "m13s4bq5kzh2",
+          "link": "LinkedIn",
+          "link-href": "https://linkedin.com"
+        },
+        {
+          "_id": "juyiJdvh_8",
+          "_key": "m1dta3opqxr3",
+          "link": "GitHub",
+          "link-href": "https://github.com"
+        }
+      ]
+    },
+    "footer-copyright": {
+      "html": "© 2026 Lumen Studio. All rights reserved.",
+      "value": [
+        {
+          "_key": "TRAptlZ1fsp4",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "KNffMK7PIREh",
+              "text": "© 2026 Lumen Studio. All rights reserved.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-paragraph": {
+      "html": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+      "value": [
+        {
+          "_key": "fTV9uAr4iJJP",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "7sTfWylCuf2b",
+              "text": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-subheading": "Follow us",
+    "footer-subheading-2": "Newsletter",
+    "announcement-paragraph": {
+      "html": "<p>New: our spring launch offer is live — 20% off all plans. <a href=\"/pricing\">See pricing →</a></p>",
+      "value": [
+        {
+          "_key": "hjipCHrm2usZ",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "BEYyKQiFh56K",
+              "text": "New: our spring launch offer is live — 20% off all plans. ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "FYtEPJTYZ3vM",
+              "text": "See pricing →",
+              "_type": "span",
+              "marks": [
+                "xiUBR3thLfOs"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "xiUBR3thLfOs",
+              "href": "/pricing",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    }
+  }
+}

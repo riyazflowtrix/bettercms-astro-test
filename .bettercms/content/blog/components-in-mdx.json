@@ -1,0 +1,228 @@
+{
+  "id": "ID6umcoCaE98TV4D0LwqI",
+  "model": "blog",
+  "slug": "components-in-mdx",
+  "locale": null,
+  "data": {
+    "h2": "Callouts",
+    "body": {
+      "html": "<p>This is an <strong>MDX</strong> post. Unlike plain Markdown, it can import and render components. The current product version is {version}, which comes from an exported variable.</p><h2>Callouts</h2><p>This text lives **inside a component** in MDX. Can the editor change it? Warning callouts use a yellow background. Success callouts have a [link inside](/pricing) them.</p><h2>A tooltip in a sentence</h2><p>Hover over this phrase to see a tooltip.</p><h2>A popup inside a blog post</h2><p>Open the popup</p><p>This popup is declared inside an MDX file. Its **text** and _image_ should be editable.</p><h2>An FAQ inside a blog post</h2><p>&lt;FaqAccordion title=&quot;Questions about this post&quot; items={[ { question: &#x27;Why use MDX?&#x27;, answer: &#x27;It lets writers drop components into long-form content.&#x27; }, { question: &#x27;Is MDX harder to edit?&#x27;, answer: &#x27;That is exactly what this post is here to find out.&#x27; }, ]} /&gt;</p><h2>Inline image</h2><p></p><p>That&#x27;s the end of the MDX test post.</p>",
+      "value": [
+        {
+          "_key": "tB1zRaLeKcst",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "KeM9E9hJxPDJ",
+              "text": "This is an ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "JXFJhWNYARTU",
+              "text": "MDX",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "NDjnV7XcP2Yb",
+              "text": " post. Unlike plain Markdown, it can import and render components. The current product version is {version}, which comes from an exported variable.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "TJQgqKzsAIHt",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "nKxIW4qkOAyK",
+              "text": "Callouts",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "TXSWTkakh9bn",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "iZMBAsaop7mn",
+              "text": "This text lives **inside a component** in MDX. Can the editor change it? Warning callouts use a yellow background. Success callouts have a [link inside](/pricing) them.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "8nS2hUWhkwGI",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "SMfJbNBXd8wu",
+              "text": "A tooltip in a sentence",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "zQF04Df1b7q4",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "6Q1pQyIkNleS",
+              "text": "Hover over this phrase to see a tooltip.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "WSQOu5cLHQOD",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "9v1wu7ALGhYT",
+              "text": "A popup inside a blog post",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "8Kc7KZ0FG4c2",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "rW30ry6wLt11",
+              "text": "Open the popup",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "Bf0QdxvSf44K",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "0YWHZQfi1UpF",
+              "text": "This popup is declared inside an MDX file. Its **text** and _image_ should be editable.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "nwL2HOVDFrzy",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "yrxaUu38xr4S",
+              "text": "An FAQ inside a blog post",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "UaqcC3v6fICq",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "CZ11yrVDq4p8",
+              "text": "<FaqAccordion title=\"Questions about this post\" items={[ { question: 'Why use MDX?', answer: 'It lets writers drop components into long-form content.' }, { question: 'Is MDX harder to edit?', answer: 'That is exactly what this post is here to find out.' }, ]} />",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "nrWvNrJAgk8B",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "4nXgdwmmdyjp",
+              "text": "Inline image",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "qgw1zzhei1ik",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "B8IBImbgkz7b",
+              "text": "",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "nPj7nP5W9vwk",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "6Wopvfl5b8Hy",
+              "text": "That's the end of the MDX test post.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "h2-2": "A tooltip in a sentence",
+    "tags": [
+      "mdx",
+      "components"
+    ],
+    "cover": {
+      "id": "12406846-7555-40a3-af79-4554694eb5b3",
+      "url": "https://cdn.bettercms.ai/media/12406846-7555-40a3-af79-4554694eb5b3/blog-cover-2.jpg?v=1",
+      "name": "blog-cover-2.jpg",
+      "altText": "Green and blue gradient cover image"
+    },
+    "title": "Components inside MDX: callouts, popups and tooltips",
+    "author": "Ben Carter",
+    "pubDate": "2026-10-10",
+    "coverAlt": "Green and blue gradient cover image",
+    "featured": false,
+    "description": "An MDX post that mixes rich text with Astro components, to test how the editor handles them."
+  }
+}

@@ -1,0 +1,813 @@
+{
+  "id": "97e342c6-2b0d-48a6-b8b1-bf65575bfe29",
+  "model": "home",
+  "slug": "home",
+  "locale": null,
+  "data": {
+    "nav-logo": {
+      "id": "efc424bd-593a-497f-83e9-7e3ed0b0502b",
+      "url": "https://cdn.bettercms.ai/media/efc424bd-593a-497f-83e9-7e3ed0b0502b/logo.svg?v=1",
+      "name": "logo.svg",
+      "altText": "Lumen Studio"
+    },
+    "cta-intro": {
+      "html": "Start a free 14-day trial. No credit card required.",
+      "value": [
+        {
+          "_key": "avEJq9QkWJjW",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "KReG3xcBLRk6",
+              "text": "Start a free 14-day trial. No credit card required.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-answer": {
+      "html": "Lumen is a <strong>dummy website</strong> built to test every kind of editable field in BetterCMS.",
+      "value": [
+        {
+          "_key": "30VrHnOq0hzc",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "fuzPyOOvEpU4",
+              "text": "Lumen is a ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "RbscWrmapM1t",
+              "text": "dummy website",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "FcBw3SIBjJLu",
+              "text": " built to test every kind of editable field in BetterCMS.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-button": {
+      "href": "/faq",
+      "label": "See all FAQs →"
+    },
+    "hero-image": {
+      "id": "9c4515e0-ab0f-49e2-92d7-ae5209556f3f",
+      "url": "https://cdn.bettercms.ai/media/9c4515e0-ab0f-49e2-92d7-ae5209556f3f/hero.webp?v=1",
+      "name": "hero.webp",
+      "altText": "Lumen editor screenshot placeholder"
+    },
+    "hero-intro": {
+      "html": "Lumen gives your team a visual editor, reusable blocks, and one-click publishing on top of a fast Astro site.",
+      "value": [
+        {
+          "_key": "s1V6WkG5UJs1",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "m9ZDWWRTiYYt",
+              "text": "Lumen gives your team a visual editor, reusable blocks, and one-click publishing on top of a fast Astro site.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "modal-list": [
+      "Unlimited editors",
+      "GitHub sync on every plan",
+      "Priority support"
+    ],
+    "modal-text": "▶ 2:14 demo video placeholder",
+    "tabs-cards": {
+      "repeatable": [
+        {
+          "_id": "rzUnYeP8MB",
+          "_key": "m6ll5p4sydg",
+          "image": {
+            "id": "7cc36fa7-d23d-447e-8301-b81294094b1f",
+            "url": "https://cdn.bettercms.ai/media/7cc36fa7-d23d-447e-8301-b81294094b1f/gallery-1.jpg?v=1",
+            "name": "gallery-1.jpg",
+            "altText": "Connect your repo"
+          },
+          "title": "Connect your repo",
+          "description": {
+            "html": "Point BetterCMS at a GitHub repository and it detects your Astro pages.",
+            "value": [
+              {
+                "_key": "p3mEufmrb6Bu",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "zRY2urTTD7If",
+                    "text": "Point BetterCMS at a GitHub repository and it detects your Astro pages.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "pkWJ_UT3tF",
+          "_key": "m1nhd33epami",
+          "image": {
+            "id": "fd27857f-234b-4a6a-b1ef-a20fd36a8cad",
+            "url": "https://cdn.bettercms.ai/media/fd27857f-234b-4a6a-b1ef-a20fd36a8cad/gallery-2.jpg?v=1",
+            "name": "gallery-2.jpg",
+            "altText": "Edit visually"
+          },
+          "title": "Edit visually",
+          "description": {
+            "html": "Change text, swap images and reorder sections without touching code.",
+            "value": [
+              {
+                "_key": "VX8ao5yieGYE",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "i0Ljfn7vwOGQ",
+                    "text": "Change text, swap images and reorder sections without touching code.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "J_zpC4af8K",
+          "_key": "mykhr1cipdv",
+          "image": {
+            "id": "f8562a2a-93ee-44c9-a001-185341418aa0",
+            "url": "https://cdn.bettercms.ai/media/f8562a2a-93ee-44c9-a001-185341418aa0/gallery-3.jpg?v=1",
+            "name": "gallery-3.jpg",
+            "altText": "Publish to GitHub"
+          },
+          "title": "Publish to GitHub",
+          "description": {
+            "html": "Each publish creates a commit, and your host rebuilds the site.",
+            "value": [
+              {
+                "_key": "Ac4KfyfxgXz3",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "yt3gqMSkSgNZ",
+                    "text": "Each publish creates a commit, and your host rebuilds the site.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "tabs-intro": {
+      "html": "Three steps from repository to live site.",
+      "value": [
+        {
+          "_key": "2VTnPFFzIHtq",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ZJI67Gs4TBp6",
+              "text": "Three steps from repository to live site.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "cta-heading": "Ready to give your marketing team the keys?",
+    "faq-heading": "Frequently asked questions",
+    "hero-button": {
+      "href": "/contact",
+      "label": "Start free trial"
+    },
+    "modal-image": {
+      "id": "4591b2f7-2dd7-4f9d-ab88-d3b7a7217ea8",
+      "url": "https://cdn.bettercms.ai/media/4591b2f7-2dd7-4f9d-ab88-d3b7a7217ea8/popup-offer.jpg?v=1",
+      "name": "popup-offer.jpg",
+      "altText": "Launch offer banner"
+    },
+    "modal-intro": {
+      "html": "<p>This popup would normally hold a video. It tests <strong>editable text inside a modal</strong> that is hidden until opened.</p>",
+      "value": [
+        {
+          "_key": "Py4OtToLK2i7",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "7W5JZ5KHTbPE",
+              "text": "This popup would normally hold a video. It tests ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "zKpIsDW6aaA6",
+              "text": "editable text inside a modal",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "vn63oc1vhC3P",
+              "text": " that is hidden until opened.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "stats-items": {
+      "repeatable": [
+        {
+          "_id": "SCcTG2cxZv",
+          "_key": "mcsehh09ux2",
+          "text": "Sites launched",
+          "number": "120+"
+        },
+        {
+          "_id": "IGenG07TCK",
+          "_key": "m11g0xl226ly",
+          "text": "Average rating",
+          "number": "4.9/5"
+        },
+        {
+          "_id": "iYIhK14rJg",
+          "_key": "m1kd6o2hbat4",
+          "text": "Faster publishing",
+          "number": "38%"
+        },
+        {
+          "_id": "ySImY2DbVH",
+          "_key": "m74kzz7dac8",
+          "text": "Support",
+          "number": "24/7"
+        }
+      ]
+    },
+    "faq-answer-2": "Anyone on your team with an editor role. Developers keep control of layout and components.",
+    "faq-question": "What is Lumen Studio?",
+    "footer-links": {
+      "repeatable": [
+        {
+          "_id": "LtE6_Ntz_z",
+          "_key": "mrb1f12rche",
+          "link": "Home",
+          "link-href": "/"
+        },
+        {
+          "_id": "jWk0NwfnG9",
+          "_key": "m1ka2asa30vf",
+          "link": "About",
+          "link-href": "/about"
+        },
+        {
+          "_id": "PwEZsFWWAN",
+          "_key": "m373jbhrfgx",
+          "link": "Pricing",
+          "link-href": "/pricing"
+        },
+        {
+          "_id": "Tih0gC0w4z",
+          "_key": "m3e7slv9cpv",
+          "link": "Blog",
+          "link-href": "/blog"
+        },
+        {
+          "_id": "hEGgLpIBPC",
+          "_key": "m1mats3wfswl",
+          "link": "FAQ",
+          "link-href": "/faq"
+        },
+        {
+          "_id": "Km9ZdEYIpy",
+          "_key": "mihah8z8urq",
+          "link": "Contact",
+          "link-href": "/contact"
+        }
+      ]
+    },
+    "hero-eyebrow": "Design + content, together",
+    "modal-button": {
+      "href": "/pricing",
+      "label": "See pricing"
+    },
+    "tabs-heading": "How it works",
+    "cards-heading": "From the blog",
+    "hero-headline": "Build pages in minutes, not sprints",
+    "modal-eyebrow": "Newsletter",
+    "modal-heading": "Product demo",
+    "modal-intro-2": {
+      "html": "<p>Use code <code>SPRING20</code> at checkout. Offer ends <strong>31 May 2026</strong>.</p>",
+      "value": [
+        {
+          "_key": "swMepUZnWQlb",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "kmC61sXfVkxs",
+              "text": "Use code ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "tPTzn7oxk6Pf",
+              "text": "SPRING20",
+              "_type": "span",
+              "marks": [
+                "code"
+              ]
+            },
+            {
+              "_key": "RrM89KFuxwMz",
+              "text": " at checkout. Offer ends ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "pULOgTKTv32F",
+              "text": "31 May 2026",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "3g0CX2nzID2Z",
+              "text": ".",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "modal-intro-3": {
+      "html": "One email a month with new templates, case studies and product updates. No spam.",
+      "value": [
+        {
+          "_key": "aODoUJojxxkh",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "E6dctkeFKjot",
+              "text": "One email a month with new templates, case studies and product updates. No spam.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-question-2": "Who can edit the content?",
+    "features-cards": {
+      "repeatable": [
+        {
+          "_id": "pNV4dy1Jkd",
+          "_key": "mi22fismefc",
+          "image": {
+            "id": "e5033a87-4161-4269-967d-2bb127b8cd00",
+            "url": "https://cdn.bettercms.ai/media/e5033a87-4161-4269-967d-2bb127b8cd00/feature-editor.webp?v=1",
+            "name": "feature-editor.webp",
+            "altText": "Visual editor"
+          },
+          "title": "✏️ Visual editor",
+          "description": {
+            "html": "Click any heading, paragraph or button and change it in place.",
+            "value": [
+              {
+                "_key": "9xuGOz0vfaLf",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "sxK5VxEH6Q6S",
+                    "text": "Click any heading, paragraph or button and change it in place.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "t5LE_slyoQ",
+          "_key": "m28hux6rz1sw",
+          "image": {
+            "id": "5d603091-a5a2-451f-9b4d-2b4f812675fc",
+            "url": "https://cdn.bettercms.ai/media/5d603091-a5a2-451f-9b4d-2b4f812675fc/feature-sync.webp?v=1",
+            "name": "feature-sync.webp",
+            "altText": "GitHub sync"
+          },
+          "title": "🔄 GitHub sync",
+          "description": {
+            "html": "Every publish becomes a clean commit in your repository.",
+            "value": [
+              {
+                "_key": "qzLMETTWwPrs",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "nglMsk73pOcJ",
+                    "text": "Every publish becomes a clean commit in your repository.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "WTqaKkGejh",
+          "_key": "myfaiouo9z7",
+          "image": {
+            "id": "2217dda2-7954-4f5d-a9b8-eb94c217bc10",
+            "url": "https://cdn.bettercms.ai/media/2217dda2-7954-4f5d-a9b8-eb94c217bc10/feature-seo.webp?v=1",
+            "name": "feature-seo.webp",
+            "altText": "SEO built in"
+          },
+          "title": "🔍 SEO built in",
+          "description": {
+            "html": "Meta titles, descriptions, Open Graph images and redirects per page.",
+            "value": [
+              {
+                "_key": "IOAtej7ts7DF",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "oXxa3fmvOtWA",
+                    "text": "Meta titles, descriptions, Open Graph images and redirects per page.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "features-intro": {
+      "html": "<p>Hardcoded subtitle with <strong data-astro-cid-lcdefpme=\"\">bold</strong>, <em data-astro-cid-lcdefpme=\"\">italic</em>, a <a href=\"/about\">link</a>, and a<span class=\"tooltip\" data-tip=\"This is tooltip text\" data-astro-cid-r5ol4lzo=\"\">tooltip</span>.</p>",
+      "value": [
+        {
+          "_key": "UVz3f44sL6bW",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "4XTgWSyR0a3b",
+              "text": "Hardcoded subtitle with ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "6Xl0wzYWcIdA",
+              "text": "bold",
+              "_type": "span",
+              "marks": [
+                "TFHOWpJBFCnB"
+              ]
+            },
+            {
+              "_key": "717pW6UTEkX3",
+              "text": ", ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "O10GkcGzjkF7",
+              "text": "italic",
+              "_type": "span",
+              "marks": [
+                "tPHrfDtPEuX5"
+              ]
+            },
+            {
+              "_key": "V660Ug9GwjV5",
+              "text": ", a ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "rdpbpLcuLmP1",
+              "text": "link",
+              "_type": "span",
+              "marks": [
+                "rGjGsk3uPLKf"
+              ]
+            },
+            {
+              "_key": "v1ODVbUJk612",
+              "text": ", and a",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "eAUrAsSz4bSM",
+              "text": "tooltip",
+              "_type": "span",
+              "marks": [
+                "jRxAzU7EOSuh"
+              ]
+            },
+            {
+              "_key": "74MCOnIk5D80",
+              "text": ".",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "strong",
+              "_key": "TFHOWpJBFCnB",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-lcdefpme": ""
+              }
+            },
+            {
+              "tag": "em",
+              "_key": "tPHrfDtPEuX5",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-lcdefpme": ""
+              }
+            },
+            {
+              "_key": "rGjGsk3uPLKf",
+              "href": "/about",
+              "_type": "link"
+            },
+            {
+              "tag": "span",
+              "_key": "jRxAzU7EOSuh",
+              "_type": "styled",
+              "attrs": {
+                "data-tip": "This is tooltip text",
+                "data-astro-cid-r5ol4lzo": ""
+              },
+              "className": "tooltip"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-heading": "Pages",
+    "footer-links-2": {
+      "repeatable": [
+        {
+          "_id": "lTHeL-7p72",
+          "_key": "m1azs33j4yme",
+          "link": "X / Twitter",
+          "link-href": "https://x.com"
+        },
+        {
+          "_id": "0O-IuqBnoy",
+          "_key": "mo2eb8ouwdq",
+          "link": "LinkedIn",
+          "link-href": "https://linkedin.com"
+        },
+        {
+          "_id": "v9YsBSmN31",
+          "_key": "m29oa5ab4ad3",
+          "link": "GitHub",
+          "link-href": "https://github.com"
+        }
+      ]
+    },
+    "modal-heading-2": "Spring launch offer: 20% off",
+    "modal-heading-3": "Get the Lumen newsletter",
+    "cta-button-label": "Claim launch offer",
+    "features-heading": "Everything your team needs",
+    "footer-copyright": {
+      "html": "© 2026 Lumen Studio. All rights reserved.",
+      "value": [
+        {
+          "_key": "38P7yYSkZPFy",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ZZXl74UMdd0v",
+              "text": "© 2026 Lumen Studio. All rights reserved.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-paragraph": {
+      "html": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+      "value": [
+        {
+          "_key": "Au4EqScT8DVm",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "5OO3AsH7VbXI",
+              "text": "Lumen Studio is a dummy company used to test BetterCMS editing.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-subheading": "Follow us",
+    "hero-button-label": "▶ Watch the demo",
+    "tabs-button-label": "Import",
+    "testimonials-items": {
+      "repeatable": [
+        {
+          "_id": "ndGLuLmmgc",
+          "_key": "mrqstm2mpp7",
+          "text": "Lena Ortiz",
+          "text-b": "Product Marketing, Quill",
+          "description": {
+            "html": "“Editing FAQs and pricing used to take a deploy. Now it takes thirty seconds.”",
+            "value": [
+              {
+                "_key": "CZZSPDquMuA7",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "6Y1iD8B7P7kn",
+                    "text": "“Editing FAQs and pricing used to take a deploy. Now it takes thirty seconds.”",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "DyCpqFGSfe",
+          "_key": "m11gs2jx8v46",
+          "text": "Priya Nair",
+          "text-b": "Head of Marketing, Northwind",
+          "description": {
+            "html": "“We shipped our new landing page in an afternoon. Marketing didn&#x27;t need a single ticket.”",
+            "value": [
+              {
+                "_key": "Rnk8asUyTVpr",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "4hBNhg9c86CN",
+                    "text": "“We shipped our new landing page in an afternoon. Marketing didn't need a single ticket.”",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "tX78FprPwL",
+          "_key": "m26wsuugmm2",
+          "text": "Tom Becker",
+          "text-b": "CTO, Brightlane",
+          "description": {
+            "html": "“The GitHub sync is the killer feature. Our devs still review every change.”",
+            "value": [
+              {
+                "_key": "UlY3MRFDwRVF",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "WPhZ5NrYqyCc",
+                    "text": "“The GitHub sync is the killer feature. Our devs still review every change.”",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "testimonials-label": "4 out of 5",
+    "footer-subheading-2": "Newsletter",
+    "tabs-button-label-2": "Edit",
+    "tabs-button-label-3": "Publish",
+    "testimonials-heading": "Loved by marketing teams",
+    "testimonials-label-2": "5 out of 5",
+    "announcement-paragraph": {
+      "html": "<p>New: our spring launch offer is live — 20% off all plans. <a href=\"/pricing\">See pricing →</a></p>",
+      "value": [
+        {
+          "_key": "tv1ksivJ2c9Z",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "VdMS2UmOzYsc",
+              "text": "New: our spring launch offer is live — 20% off all plans. ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "gTBnyvZW1z29",
+              "text": "See pricing →",
+              "_type": "span",
+              "marks": [
+                "7KlGOaBRSx2p"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "7KlGOaBRSx2p",
+              "href": "/pricing",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    }
+  }
+}
